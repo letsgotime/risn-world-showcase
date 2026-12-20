@@ -2,6 +2,8 @@
 
 <h3 align="center">An artist&#x27;s site, shop and print pipeline, by Rian Brooks.</h3>
 
+A custom web app and print on demand store for an independent artist: Paddock20 built the site, the shop and the print pipeline for RISN World as one piece.
+
 <p align="center"><img src="assets/badges/html.svg" alt="HTML" height="28"> <img src="assets/badges/css.svg" alt="CSS" height="28"> <img src="assets/badges/javascript.svg" alt="JavaScript" height="28"> <img src="assets/badges/gsap.svg" alt="GSAP" height="28"> <img src="assets/badges/lenis.svg" alt="Lenis" height="28"> <img src="assets/badges/node.svg" alt="Node" height="28"> <img src="assets/badges/python.svg" alt="Python" height="28"> <img src="assets/badges/playwright.svg" alt="Playwright" height="28"></p>
 
 <h3><img src="assets/head-before-now.png" alt="Before and now" width="100%"></h3>
@@ -15,7 +17,7 @@
 
 <h3><img src="assets/head-features.png" alt="Feature rundown" width="100%"></h3>
 
-25 features, grouped by what they do for the owner.
+25 features, grouped by what they do.
 
 <p align="center"><img src="assets/features.png" alt="The features, grouped by group name" width="100%"></p>
 
@@ -70,15 +72,21 @@
 
 A page is a screen you can open, an API route is one job the site does behind it, and a build script is one step in the art and site pipeline.
 
-**Stack.** Static HTML, CSS and JavaScript · GSAP and Lenis motion · view transitions · Node serverless functions · Python site and art pipeline · Playwright release checks.
-
 <h3><img src="assets/head-screens.png" alt="Screens" width="100%"></h3>
 
-<p align="center"><img src="assets/screen-1.png" alt="Site on desktop and phone. The home page, the deck shop and the originals section on a phone." width="100%"></p>
+<p align="center"><img src="assets/screen-1.png" alt="The home page. Graffiti characters to wear, with the shop one tap away." width="100%"></p>
 
-<p align="center"><img src="assets/screen-2.png" alt="The home page. Original characters, hand drawn, with the shop one click away." width="100%"></p>
+<p align="center"><img src="assets/screen-2.png" alt="Custom boards and the crew. The board shop with deck and snowboard options, and the character pages." width="100%"></p>
 
-<p align="center"><img src="assets/screen-3.png" alt="On a phone. The home page and the characters section, built for a thumb." width="100%"></p>
+<p align="center"><img src="assets/screen-3.png" alt="Hire the artist. A request page for custom art, and the board shop on a phone." width="100%"></p>
+
+<h3><img src="assets/head-built-with.png" alt="Built with" width="100%"></h3>
+
+**Built with:** `HTML` · `CSS` · `JavaScript` · `GSAP` · `Lenis` · `Node` · `Python` · `Playwright` · `Payments` · `Email notifications`
+
+<p align="center"><img src="assets/built-with.png" alt="Built with: HTML, CSS, JavaScript, GSAP, Lenis, Node, Python, Playwright, Payments, Email notifications" width="100%"></p>
+
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
 
 ---
 

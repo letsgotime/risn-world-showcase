@@ -4,7 +4,7 @@
 
 A custom web app and print on demand store for an independent artist: Paddock20 built the site, the shop and the print pipeline for RISN World as one piece.
 
-<p align="center"><img src="assets/badges/html.svg" alt="HTML" height="28"> <img src="assets/badges/css.svg" alt="CSS" height="28"> <img src="assets/badges/javascript.svg" alt="JavaScript" height="28"> <img src="assets/badges/gsap.svg" alt="GSAP" height="28"> <img src="assets/badges/lenis.svg" alt="Lenis" height="28"> <img src="assets/badges/node.svg" alt="Node" height="28"> <img src="assets/badges/python.svg" alt="Python" height="28"> <img src="assets/badges/playwright.svg" alt="Playwright" height="28"></p>
+<p align="center"><img src="assets/badges/html.svg" alt="HTML" height="32"> <img src="assets/badges/css.svg" alt="CSS" height="32"> <img src="assets/badges/javascript.svg" alt="JavaScript" height="32"> <img src="assets/badges/gsap.svg" alt="GSAP" height="32"> <img src="assets/badges/lenis.svg" alt="Lenis" height="32"> <img src="assets/badges/node.svg" alt="Node" height="32"> <img src="assets/badges/python.svg" alt="Python" height="32"> <img src="assets/badges/playwright.svg" alt="Playwright" height="32"></p>
 
 <h3><img src="assets/head-before-now.png" alt="Before and now" width="100%"></h3>
 

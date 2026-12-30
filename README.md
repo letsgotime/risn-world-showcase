@@ -2,7 +2,7 @@
 
 <h3 align="center">An artist&#x27;s site, shop and print pipeline, by Rian Brooks.</h3>
 
-A custom web app and print on demand store for an independent artist: Paddock20 built the site, the shop and the print pipeline for RISN World as one piece.
+An ecommerce website for an independent artist: Paddock20 built the site, the shop and the print on demand pipeline for RISN World as one piece.
 
 <p align="center"><img src="assets/badges/html.svg" alt="HTML" height="32"> <img src="assets/badges/css.svg" alt="CSS" height="32"> <img src="assets/badges/javascript.svg" alt="JavaScript" height="32"> <img src="assets/badges/gsap.svg" alt="GSAP" height="32"> <img src="assets/badges/lenis.svg" alt="Lenis" height="32"> <img src="assets/badges/node.svg" alt="Node" height="32"> <img src="assets/badges/python.svg" alt="Python" height="32"> <img src="assets/badges/playwright.svg" alt="Playwright" height="32"></p>
 
@@ -86,7 +86,7 @@ A page is a screen you can open, an API route is one job the site does behind it
 
 <p align="center"><img src="assets/built-with.png" alt="Built with: HTML, CSS, JavaScript, GSAP, Lenis, Node, Python, Playwright, Payments, Email notifications" width="100%"></p>
 
-Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com). See [website development services](https://paddock20.com/website-development).
 
 ---
 
